@@ -1,0 +1,4 @@
+flattrade
+pandas
+rich
+playsound
